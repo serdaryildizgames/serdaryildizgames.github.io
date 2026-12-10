@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><title>relay</title><p>relay</p>
 <script>
-const OK=['https://appstoreconnect.apple.com','https://play.google.com'];
+const OK=['https://appstoreconnect.apple.com','https://play.google.com','https://www.tiktok.com'];
 addEventListener('message',async e=>{if(!OK.includes(e.origin)||!e.data||!e.data.files)return;
  for(const f of e.data.files){try{const b=await (await fetch(f+'?v='+Date.now())).arrayBuffer();e.source.postMessage({relay:1,f,b},e.origin,[b])}catch(err){e.source.postMessage({relay:1,f,err:String(err)},e.origin)}}});
 if(window.opener)for(const o of OK)try{window.opener.postMessage({relayReady:1},o)}catch(e){}
