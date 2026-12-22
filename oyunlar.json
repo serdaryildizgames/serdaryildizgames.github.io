@@ -1,0 +1,16 @@
+{
+  "android": [
+    "merge-bazaar",
+    "nazar-pop",
+    "cini-blok",
+    "cini-eslestir"
+  ],
+  "ios": [
+    "merge-bazaar",
+    "cini-blok",
+    "cini-eslestir",
+    "ilim-bahcesi",
+    "drill-drop"
+  ],
+  "games": []
+}
