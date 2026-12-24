@@ -1,16 +1,17 @@
 {
-  "android": [
-    "merge-bazaar",
-    "nazar-pop",
-    "cini-blok",
-    "cini-eslestir"
-  ],
-  "ios": [
-    "merge-bazaar",
-    "cini-blok",
-    "cini-eslestir",
-    "ilim-bahcesi",
-    "drill-drop"
-  ],
-  "games": []
+ "android": [
+  "merge-bazaar",
+  "nazar-pop",
+  "cini-blok",
+  "cini-eslestir",
+  "hali-akisi"
+ ],
+ "ios": [
+  "merge-bazaar",
+  "cini-blok",
+  "cini-eslestir",
+  "ilim-bahcesi",
+  "drill-drop"
+ ],
+ "games": []
 }
