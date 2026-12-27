@@ -1,13 +1,13 @@
 {
   "enabled": false,
   "apps": {
-    "cini-blok": false,
+    "cini-blok": true,
     "cini-eslestir": true,
     "merge-bazaar": true,
-    "nazar-pop": false,
+    "nazar-pop": true,
     "hali-akisi": false,
     "cini-sudoku": false,
     "cini-mahjong": false
   },
-  "not": "27 Aralik 2026: AdMob yeniden etkin. Merge Bazaar ve Cini Match acik. Sorun olursa ilgili oyunu false yap."
+  "not": "27 Aralik 2026: Merge, Match, Blok ve Nazar acik (AdMob onayli). Sorun olursa ilgili oyunu false yap."
 }
