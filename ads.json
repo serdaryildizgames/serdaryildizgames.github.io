@@ -5,9 +5,9 @@
     "cini-eslestir": true,
     "merge-bazaar": true,
     "nazar-pop": true,
-    "hali-akisi": false,
-    "cini-sudoku": false,
+    "hali-akisi": true,
+    "cini-sudoku": true,
     "cini-mahjong": false
   },
-  "not": "27 Aralik 2026: Merge, Match, Blok ve Nazar acik (AdMob onayli). Sorun olursa ilgili oyunu false yap."
+  "not": "27 Aralik 2026: Merge, Match, Blok, Nazar, Hali ve Sudoku acik (AdMob onayli). Sorun olursa ilgili oyunu false yap."
 }
