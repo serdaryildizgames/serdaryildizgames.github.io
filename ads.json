@@ -1,7 +1,7 @@
 {
   "enabled": false,
   "apps": {
-    "cini-blok": false,
+    "cini-blok": true,
     "cini-eslestir": true,
     "merge-bazaar": true,
     "nazar-pop": true,
@@ -9,5 +9,5 @@
     "cini-sudoku": true,
     "cini-mahjong": false
   },
-  "not": "28 Aralik 2026: Blok TEDBIREN KAPALI (4 tiklama, hepsi TR). Merge, Match, Nazar, Hali, Sudoku acik."
+  "not": "29 Aralik 2026: Merge, Match, Blok, Nazar, Hali, Sudoku acik. Sorun olursa ilgili oyunu false yap."
 }
